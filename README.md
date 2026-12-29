@@ -39,12 +39,21 @@ after demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION
+<img width="1049" height="1600" alt="WhatsApp Image 2026-12-29 at 6 07 43 PM" src="https://github.com/user-attachments/assets/d4d85796-b865-46f8-992b-c461af070d7f" />
+
 
 
 # CALCULATION
+<img width="1558" height="1600" alt="WhatsApp Image 2026-12-29 at 6 53 40 PM" src="https://github.com/user-attachments/assets/f12f8c94-9dca-46aa-a12b-6f694f7a2c91" />
+<img width="815" height="1599" alt="WhatsApp Image 2026-12-29 at 6 53 41 PM" src="https://github.com/user-attachments/assets/1aa3fe2f-abe5-407c-9bb0-20a935bd8aeb" />
+
+
 
 
 # MODEL GRAPH
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-29 at 6 53 41 PM (1)" src="https://github.com/user-attachments/assets/e7d27bf5-56a9-4106-b3a3-7a12df74d5a3" />
+
 
 # RESULT
+Thus, the DSB-SC modulated signal was successfully generated using scilab.
 
