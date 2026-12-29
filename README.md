@@ -29,7 +29,32 @@ high-frequency components).
 frequency components and recover the original message signal. 
 5. Visualization: 
 Plot the message signal, carrier signal, DSBSC modulated signal, and the recovered signal 
-after demodulation. 
+after demodulation.
+
+CODE:
+clc;
+clear;
+close;
+Em=15;
+Ec=30;
+fm=100;
+fc=1000;
+t=0.1;
+dt=0.00001;
+time=0:dt:t;
+m=Em*cos(2*%pi*fm*time);
+c=Ec*cos(2*%pi*fc*time);
+dsbsc=m.*c;
+subplot(3,1,1);
+plot(time,m);
+xtitle("Message Signal","Time (s)","Amplitude");
+subplot(3,1,2);
+plot(time,c);
+xtitle("Carrier Signal","Time (s)","Amplitude");
+subplot(3,1,3);
+plot(time,dsbsc);
+xtitle("DSB-SC Modulated Signal","Time (s)","Amplitude");
+
 # Procedure 
  Refer Algorithms and write code for the experiment. 
  Open SCILAB in System 
