@@ -77,6 +77,9 @@ xtitle("DSB-SC Modulated Signal","Time (s)","Amplitude");
 
 # MODEL GRAPH
 <img width="1599" height="899" alt="WhatsApp Image 2026-12-29 at 6 53 41 PM (1)" src="https://github.com/user-attachments/assets/e7d27bf5-56a9-4106-b3a3-7a12df74d5a3" />
+MARK SPLIT-UP:
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-30 at 2 29 35 PM" src="https://github.com/user-attachments/assets/b6d2b23b-8598-444a-95ab-adce346ea7f9" />
+
 
 
 # RESULT
